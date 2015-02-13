@@ -14,8 +14,9 @@ mlr is a powerful package for general-purpose machine learning in R. Read more d
 https://github.com/berndbischl/mlr
 
 mlr already contains a very powerful machine learning routines. But 
-
-https://github.com/berndbischl/ParamHelpers
+There are other R packages, that specialize on different ensembles, e.g.
+h2o (https://github.com/h2oai/h2o/tree/master/R/ensemble) contains some code for stacking,
+for a short list see also http://blog.revolutionanalytics.com/2014/04/ensemble-packages-in-r.html
 
 You can study how this are used in Learner parameter definition here:
 
