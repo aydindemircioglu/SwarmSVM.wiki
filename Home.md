@@ -10,11 +10,11 @@ b) We are willing to work with students and mentor other projects which deal wit
 **Summary:** Implement several ensemble SVM learners in mlr and improve mlr to be able to handle ensemble learners in a systematic way.
 
 **Description:** 
-Ensemble learning is a powerful method to utilize the diversity of machine learning methods. An ensemble of learners is able to outperform every one of its members. While in general they are well-known, their full power, especially in applications, is still not often exploited. One of the reasons for this is that many software packages exhibit none or only rudimentary support for ensemble learning. Though there are several R packages capable of creating ensemble learners, like h2o (https://github.com/h2oai/h2o/tree/master/R/ensemble), nearly all of them only specialize on specific ensembles. For a list of these specialized packages see  http://blog.revolutionanalytics.com/2014/04/ensemble-packages-in-r.html
+Ensemble learning is a powerful method to utilize the diversity of machine learning methods. An ensemble of learners is potentially able to outperform every one of its members. While in general this is well-known, the full power of ensembles, especially in applications, is still not often exploited. One of the reasons for this is that many software packages exhibit none or only rudimentary support for ensemble learning. For example, though there are several R packages capable of creating ensemble learners, like h2o (https://github.com/h2oai/h2o/tree/master/R/ensemble), nearly all of them specialize on specific ensembles only. For a list of these specialized packages see  http://blog.revolutionanalytics.com/2014/04/ensemble-packages-in-r.html
 
-This is also true for mlr, one of the larger general-purpose machine learning libraries in R (see https://github.com/berndbischl/mlr for details). Although mlr contains a variety of machine learning routines and supports basic ensemble methods like boosting and bagging, and furthermore a few basic building blocks like clustering, random subspace, mlr includes no ready-to-use ensemble learner. It is also missing a systematic approach to allow for creating new ensemble learning methods.  
+This is also true for mlr, one of the larger general-purpose machine learning libraries in R (see https://github.com/berndbischl/mlr for more information on mlr). Although mlr contains a variety of machine learning routines and supports basic ensemble methods like boosting and bagging, and furthermore a few basic building blocks like clustering and random subspace, mlr includes no ready-to-use ensemble learner. It is also missing an explicit, systematic approach for creating new ensemble learning methods.  
 
-Goal of this project is to gather insight on how such a systematic support for ensemble learners can be achieved in mlr. This problem will be approached in a hands-on, step-by-step fashion and will focus on ensemble support vector machines. It will start by analyzing the key building blocks of several ensemble SVM learners, notably Divide-and-Conquer SVM (http://arxiv.org/abs/1311.0914), Clustered Support Vector Machines (http://jmlr.org/proceedings/papers/v31/gu13b.html) and Mixture of SVM Expert (see http://dl.acm.org/citation.cfm?id=638957). By implementing these blocks in mlr, it will be possible to add these methods as learners in mlr. With this deeper understanding, defining a more general way of creating ensemble learners in mlr will be possible. 
+Goal of this project is to gather insight on how such a systematic support for ensemble learners can be achieved in mlr. This problem will be approached in a hands-on, step-by-step fashion and will focus on ensemble support vector machines (SVM). It will start by analyzing the key building blocks of several ensemble SVM learners, notably Divide-and-Conquer SVM (http://arxiv.org/abs/1311.0914), Clustered Support Vector Machines (http://jmlr.org/proceedings/papers/v31/gu13b.html) and Mixture of SVM Expert (see http://dl.acm.org/citation.cfm?id=638957). By implementing these blocks in mlr, it will be possible to add these methods as new learners to mlr. Finally, with this deeper understanding, defining a more general way of creating ensemble learners in mlr will be possible. 
 
 **Related work:** 
 * ??
@@ -26,9 +26,9 @@ Goal of this project is to gather insight on how such a systematic support for e
 
 * Implement the above mentioned three ensemble SVM learner.
 
-* From the gained experience, define a dedicated and extensible API to allow for easy cration of ensemble learners in mlr.
+* From the gained experience, define a dedicated and extensible way to allow for easy creation of ensemble learners in mlr.
 
-* Create new ensemble SVM methods by the newly generated API.
+* Create new ensemble SVM methods in mlr.
 
 
 **Skills required:** 
@@ -49,6 +49,8 @@ Goal of this project is to gather insight on how such a systematic support for e
 * Implementation of all three methods as separate learners in mlr. Reproduction of the numbers in the corresponding papers.
 
 * Definition, and if time permits implementation, of a general way to support ensemble learning in mlr.
+
+* Using these new functions to create new ensemble SVM learners.
 
 **Mentors:**
 
