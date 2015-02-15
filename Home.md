@@ -13,7 +13,8 @@ b) We are willing to work with students and mentor other projects which deal wit
 mlr is a powerful package for general-purpose machine learning in R. Read more details on it here and in its tutorial:
 https://github.com/berndbischl/mlr
 
-mlr already contains a very powerful machine learning routines. But while ensemble methods like boosting and bagging are implemented, many other things are missing, e.g. advanced ensemble aggregation methods. 
+mlr already contains a very powerful machine learning routines. But while ensemble methods like boosting and bagging are implemented, 
+Furthermore, mlr allows for an easy way to resample the data. This is very similar to ensemble learning. What is missing are e.g. more advanced ensemble aggregation methods. 
 
 There are other R packages, that specialize on different ensembles, e.g.
 h2o (https://github.com/h2oai/h2o/tree/master/R/ensemble) contains some code for stacking,
