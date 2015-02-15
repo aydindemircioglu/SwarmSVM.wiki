@@ -13,11 +13,13 @@ b) We are willing to work with students and mentor other projects which deal wit
 mlr is a powerful package for general-purpose machine learning in R. Read more details on it here and in its tutorial:
 https://github.com/berndbischl/mlr
 
-mlr already contains a very powerful machine learning routines. But while ensemble methods like boosting and bagging are implemented, many other things are missing, e.g. advanced ensemble aggregation methods and diverse clustering algorithms.
+mlr already contains a very powerful machine learning routines. But while ensemble methods like boosting and bagging are implemented, many other things are missing, e.g. advanced ensemble aggregation methods. 
+
 There are other R packages, that specialize on different ensembles, e.g.
 h2o (https://github.com/h2oai/h2o/tree/master/R/ensemble) contains some code for stacking,
 for a short list see also http://blog.revolutionanalytics.com/2014/04/ensemble-packages-in-r.html
 
+Fortunately, mlr already contains diverse clustering algorithms like fuzzy c-means.
 
 
 The main focus of the task is to define a general way to be able to easily construct an ensemble, trying to be as general as possible. The power of this framework should be shown by implementing at least three of the ensemble SVMs algorithms from X.
@@ -37,7 +39,7 @@ But it also has some current drawbacks and options for strong improvements, see 
 * Mention caret tuning?
 
 **Potential tasks:** 
-* Define several building blocks especially for ensemble SVMs. These include clustering methods of the data.
+* Define several building blocks especially for ensemble SVMs. 
 
 * Write several aggregation methods, the most basic one majority voting.
 
@@ -45,17 +47,11 @@ But it also has some current drawbacks and options for strong improvements, see 
 
 * Implement some of the ensemble SVMs 
 
-* Parameters should know their default box-constraints for optimization. Currently the user has to set these manually for a tuning run.
-
-* Parameters should encode whether it is preferable to optimize them with a transformation, e.g. on a logscale. Eg. for the SVM again, we typically optimize C and gamma on a log2 scale from -15 to 15.
-
-* Using the submodel trick in tuning:
-https://github.com/berndbischl/mlr/issues/223
 
 
 **Skills required:** 
 
-* Interest in and at least a little bit background knowledge of machine learning / predictive modelling
+* Interest in and some background knowledge of machine learning and support vector machines. Having successfully attended to an online course like Andrew Ng's 'Machine Learning' (see https://www.coursera.org/course/ml) is a good basis.  
 
 * R programming
 
