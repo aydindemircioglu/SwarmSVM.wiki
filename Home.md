@@ -61,10 +61,10 @@ But it also has some current drawbacks and options for strong improvements, see 
 
 * Being able to cooperate with a larger number of people on a larger software project. This requires skills in software engineering, communication and some diligence.
 
-**Test:** Fork the package on [GH](https://github.com/berndbischl/mlr) and create a pull-request which implements a new learner. Or work on something simple in our issue tracker.
+**Test:** Reproduce the numbers in paper X. Create a new ensemble like Y.
 
-**Mentor:**
+**Mentors:**
 
 * Bernd Bischl https://github.com/berndbischl ([@](mailto:bernd_bischl {at} gmx {dot} net))
 
-* Who else from our team?
+* Aydin Demircioglu https://github.com/aydindemircioglu ([@](mailto:aydin.demirciglu {at} ini {dot} rub {dot} de))
