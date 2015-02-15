@@ -17,15 +17,14 @@ This is also true for mlr, one of the larger general-purpose machine learning li
 Goal of this project is to gather insight on how such a systematic support for ensemble learners can be achieved in mlr. This problem will be approached in a hands-on, step-by-step fashion and will focus on ensemble support vector machines. It will start by analyzing the key building blocks of several ensemble SVM learners, notably Divide-and-Conquer SVM (http://arxiv.org/abs/1311.0914), Clustered Support Vector Machines (http://jmlr.org/proceedings/papers/v31/gu13b.html) and Mixture of SVM Expert (see http://dl.acm.org/citation.cfm?id=638957). By implementing these blocks in mlr, it will be possible to add these methods as learners in mlr. With this deeper understanding, defining a more general way of creating ensemble learners in mlr will be possible. 
 
 **Related work:** 
-* Add section from our paper?
-* Mention caret tuning?
+* ??
 
 **Potential tasks:** 
 * Define several building blocks that are needed for ensemble SVMs, e.g. kernel k-means.
 
 * Write several general ensemble aggregation methods like Nash votes and selection nets.
 
-* Implement some of the ensemble SVMs.
+* Implement the above mentioned three ensemble SVM learner.
 
 * From the gained experience, define a dedicated and extensible API to allow for easy cration of ensemble learners in mlr.
 
