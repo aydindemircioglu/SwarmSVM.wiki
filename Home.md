@@ -22,6 +22,13 @@ for a short list see also http://blog.revolutionanalytics.com/2014/04/ensemble-p
 
 Fortunately, mlr already contains diverse clustering algorithms like fuzzy c-means.
 
+implement mixture of experts, and where necessary introduce new functionality into mlr.
+
+wrapped learner works already with bagging
+
+double-bagged SVM.
+
+In spirit the new functionality is similar to Benchmark Experiments.
 
 The main focus of the task is to define a general way to be able to easily construct an ensemble, trying to be as general as possible. The power of this framework should be shown by implementing at least three of the ensemble SVMs algorithms from X.
 
