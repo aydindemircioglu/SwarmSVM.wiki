@@ -49,11 +49,17 @@ By implementing these blocks in mlr, the practical value of mlr will enhance gre
 
 
 **Expected Results:** 
-* Implementation of key building blocks of the Divide-and-Conquer SVM, Clustered Support Vector Machines and Mixture of SVM Experts, e.g. DC-SVM needs kernel k-means.
+* Identify the key building blocks of the above three methods (e.g. DC-SVM needs kernel k-means). 
 
-* Implementation of all three methods as separate learners in mlr. 
+* Implement these in mlr (some exist, some do not). These must be shown to work by themselves on benchmark data sets.
 
-* Being able to reproduce the experimental part in the corresponding papers. 
+* Identify all hyperparameters of the three methods.
+
+* Implementation of all three methods as separate learners in mlr (in the order above). 
+
+* Reproduce the key experimental part in the corresponding papers, i.e. show that the implemented solver exhibits a similar accuracy. Do this also step-by-step, i.e. algorithm by algorithm.
+
+* If time permits: As implementations in R are often slower than in languages like C/C++, try to speed things up by exporting parts of the code to C++. Ideally the implementations should nearly as fast as the numbers given in the paper.
 
 
 **Mentors:**
