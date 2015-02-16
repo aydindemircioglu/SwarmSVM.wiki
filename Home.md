@@ -1,3 +1,14 @@
+TODOs:
+
+* Move the detailed comparison to other packages in the summary to "Related work". You already have the text.
+
+* mlr's current capabilities are wrong. We support as baselearners: boosting, random forests, and some other stuff. For generic ensembles we support a) Bagging b) Stacking. Clustering is there, too.
+Random subspaces not?
+
+* I guess you need to define simple test(s) so people no they are up for the task. Something really simple they should be able to perform in very few hours.
+
+* Which of the mentioned ensemble methods can ONLY be used for SVMs?
+
 a) On this page we will outline our GSOC 2015 project proposal
 IF THIS LINE IS HERE THE PROPOSAL IS NOT DONE YET!
 
