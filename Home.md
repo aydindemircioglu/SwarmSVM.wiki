@@ -42,11 +42,10 @@ By implementing these blocks in mlr, the practical value of mlr will enhance gre
 
 
 **Related work:** 
-* There are several R packages capable of creating ensemble learners, like h2o (https://github.com/h2oai/h2o/tree/master/R/ensemble), but nearly all of them specialize on specific ensembles only. For a list of these specialized packages see  http://blog.revolutionanalytics.com/2014/04/ensemble-packages-in-r.html
-
+* There are several R packages capable of creating ensemble learners, like h2o (https://github.com/h2oai/h2o/tree/master/R/ensemble), but nearly all of them specialize on specific ensembles only. For a list of these specialized packages see  http://blog.revolutionanalytics.com/2014/04/ensemble-packages-in-r.html . None of them contain any kind of ensemble SVM learner.
 
 **Potential tasks:** 
-* Define several building blocks that are needed for ensemble SVMs, e.g. kernel k-means.
+* Define and implement building blocks that are needed for ensemble SVMs.
 
 * Implement the above mentioned three ensemble SVM learner.
 
@@ -65,12 +64,13 @@ By implementing these blocks in mlr, the practical value of mlr will enhance gre
 
 * Being able to cooperate with a larger number of people on a larger software project. This requires skills in software engineering, communication and some diligence.
 
+
 **Expected Results:** 
 * Implementation of key building blocks of the Divide-and-Conquer SVM, Clustered Support Vector Machines and Mixture of SVM Experts, e.g. DC-SVM needs kernel k-means.
 
 * Implementation of all three methods as separate learners in mlr. 
 
-* Being able to reproduce the experimental part in the corresponding papers.
+* Being able to reproduce the experimental part in the corresponding papers. 
 
 
 **Mentors:**
